@@ -17,8 +17,12 @@ El proyecto fue presentado en la feria universitaria Ingenia Futuro el viernes 2
 ![Imagen de WhatsApp 2023-11-15 a las 10 27 25_52d122cc](https://github.com/AngelLeguizamon/Foodineitor/assets/146735840/b12d5a9f-ceeb-4b81-8ff9-4116f3d8bb74)
 
 ## Resultado final
-A continuación podemos ver el resultado final del proyecto (Un dispositivo de alimentación automático controlado remotamente por medio de una pagina web)
+(A continuación podemos ver el resultado final del proyecto (Un dispositivo de alimentación automático controlado remotamente por medio de una pagina web)
 ![Imagen de WhatsApp 2023-11-23 a las 16 15 31_e55d9ade](https://github.com/AngelLeguizamon/Foodineitor/assets/146735840/ce846afc-a747-4ece-a7d5-589b418587f9)
 
-## Video 
+(interfaz grafica de la pagina web que controla el "Foodineitor")
+![Imagen de WhatsApp 2023-11-23 a las 16 54 48_209f45a4](https://github.com/AngelLeguizamon/Foodineitor/assets/146735840/97e93e51-4c83-4363-862f-c6f967ef21b1)
 
+
+## Video 
+https://www.youtube.com/channel/UCsRJkQa0zxW-U6Hw23yUA
