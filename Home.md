@@ -5,7 +5,12 @@
 - Juan Ángel Leguizamón González (jleguizamong@unal.edu.co)
 
 ## Introducción
-Para los que tenemos una mascota en casa sabemos lo difícil que resulta viajar o salir por un tiempo prudente dejando al pequeño en casa, usualmente de los primeros pensamientos que se tienen es ¿cómo va a comer mientras yo no esté? o ¿Cómo sabré si comió la comida que le dejé? Sería ideal poder despreocuparse de esto y que desde cualquier lugar cada uno pueda presionar un botón y hacer que caiga la comida en el plato, saber si comió e incluso poder programar cuándo y cuánta comida cae en el plato. Esta es la base de Foodineitor, para este problema se diseñó un dispensador de comida que puede ser controlado desde una pagina web, permitiendo programar horarios de alimentacion e incluso conocer cuanto ha comido y cuanta comida queda en el dispensador.
+Las soluciones tecnologicas automatizadas cada vez se acercan mas a las necesidades cotidianas de la actualidad, es por ello que surge "Foodineitor" un alimentador automático para mascotas, que fusiona la electrónica, la conectividad web y la atención al bienestar animal. En respuesta a la amplia demanda de soluciones prácticas para el cuidado de las mascotas en entornos urbanos cada vez más dinámicos, la creacion de nuestro dispositivo esta centrada en el uso del chip ESP32, capaz de ofrecer una experiencia de alimentación automatizada y de control remoto a través de una interfaz grafica.
+
+Este proyecto no solo representa un ejercicio academico con el cual desarrollamos habilidades tecnicas orientadas a la ingenieria electronica, sino que también aborda de manera directa las necesidades de aquellos que comparten su vida con mascotas, siendo una mejora importante en la calidad de vida de los mismos, Esto a su vez permite que el proyecto pueda convertirse en una futura oportunidad de negocio.
+
+A continuación y a lo largo de esta wiki describiremos los procesos de diseño y manufacturación que empleamos en "Foodineitor" a lo largo de las actividades realizadas en la clase de Taller de electrónica.
+
 
 ## Poster Ingenia Futuro
 ![Imagen de WhatsApp 2023-11-15 a las 10 27 25_52d122cc](https://github.com/AngelLeguizamon/Foodineitor/assets/146735840/b12d5a9f-ceeb-4b81-8ff9-4116f3d8bb74)
