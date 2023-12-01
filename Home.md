@@ -25,4 +25,4 @@ A continuación y a lo largo de esta "wiki" describiremos los procesos de diseñ
 
 
 ## Video 
-https://www.youtube.com/channel/UCsRJkQa0zxW-U6Hw23yUA
+
