@@ -4,4 +4,4 @@
 ## Diagramas tecnológicos
 
 
-##Diagrama de flujo general del proyecto
+## Diagrama de flujo general del proyecto
