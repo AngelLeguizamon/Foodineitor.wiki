@@ -13,7 +13,7 @@ A continuación y a lo largo de esta "wiki" describiremos los procesos de diseñ
 
 
 ## Poster Ingenia Futuro
-El proyecto fue presentado en la feria universitaria Ingenia Futuro el viernes 24-11-2023 en la cual presentamos el siguiente poster
+(El proyecto fue presentado en la feria universitaria Ingenia Futuro el viernes 24-11-2023 en la cual presentamos el siguiente poster)
 ![Imagen de WhatsApp 2023-11-15 a las 10 27 25_52d122cc](https://github.com/AngelLeguizamon/Foodineitor/assets/146735840/b12d5a9f-ceeb-4b81-8ff9-4116f3d8bb74)
 
 ## Resultado final
